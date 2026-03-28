@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pink_very_soft">#FFD6E0</color>
+    <color name="pink_soft">#FFC0CF</color>
+    <color name="pink_medium">#FFA0B6</color>
+    <color name="lavender">#C1C1ED</color>
+    <color name="lavender_soft">#B3B3E3</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- meter colors -->
+    <color name="green">#4CAF50</color>
+    <color name="yellow">#FF8F00</color>
+    <color name="red">#F44336</color>
+</resources>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_gradient">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="30dp"
+        android:gravity="center">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💸 Boros Meter"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="30dp"/>
+
+        <!-- Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/white"
+            android:padding="20dp"
+            android:elevation="6dp">
+
+            <EditText
+                android:id="@+id/inputBudget"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Masukkan Budget"
+                android:textColor="@color/black"
+                android:textColorHint="@color/black"
+                android:background="@drawable/input_background"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="15dp"/>
+
+            <EditText
+                android:id="@+id/inputPengeluaran"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Masukkan Pengeluaran"
+                android:textColor="@color/black"
+                android:textColorHint="@color/black"
+                android:background="@drawable/input_background"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="20dp"/>
+
+            <Button
+                android:id="@+id/btnHitung"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="Hitung"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:background="@drawable/button_background"
+                android:layout_marginBottom="20dp"/>
+
+            <ProgressBar
+                android:id="@+id/progressBar"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="18dp"
+                android:max="100"
+                android:progress="0"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:id="@+id/tvHasil"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Seberapa Boros Lo"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
